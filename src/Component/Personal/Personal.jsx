@@ -131,7 +131,7 @@ const Personal = () => {
       <div className="mx-auto max-w-4xl">
         <div className="overflow-hidden rounded-3xl bg-white/80 backdrop-blur-xl shadow-2xl border border-white/20">
           <div className="relative overflow-hidden bg-gradient-to-r from-blue-700 via-indigo-700 to-purple-700 p-10 text-white">
-            <h1 className="text-4xl font-extrabold tracking-tight">Registro Docente 2026</h1>
+            <h1 className="text-4xl font-extrabold tracking-tight">Registro Personal 2026</h1>
           </div>
           
           <form onSubmit={handleSubmit} className="space-y-8 p-10">
@@ -180,7 +180,7 @@ const Personal = () => {
                 type="submit"
                 className="flex-1 rounded-2xl bg-slate-800 py-4 text-base font-bold text-white hover:bg-slate-900 cursor-pointer"
               >
-                Enviar Datos a la Nube
+                Enviar Datos 
               </button>
 
               <button
